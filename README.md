@@ -88,7 +88,6 @@
 | 开黑大厅 | <https://lvwan.shiqu.net/chatroom.html> |
 | 关于我们 | <https://lvwan.shiqu.net/about.html> |
 | 声明条款 | <https://lvwan.shiqu.net/terms.html> |
-| 客户端源码仓库 | <https://github.com/qq2991807184/lvwanzhushou> |
 
 ---
 
@@ -116,6 +115,6 @@ A：请检查邮箱垃圾箱；GitHub 登录需在官网或客户端登录页使
 
 ## 说明
 
-- 本仓库仅用于发布安装包与更新日志，**不包含客户端源码**；源码仓库见上方链接。
+- 本仓库仅用于发布安装包与更新日志，**不包含客户端源码**。
 - 绿玩盒子是第三方辅助工具，与 Riot Games、腾讯及其关联公司无关；《英雄联盟》及相关商标归其权利人所有。
 - 使用本软件即表示同意官网《[声明条款](https://lvwan.shiqu.net/terms.html)》。
